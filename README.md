@@ -1,4 +1,9 @@
 <div align="center">
+  <img src="github-banner.png" width="100%" alt="Vetrivel Developer Banner" />
+</div>
+
+<br/>
+<div align="center">
 
 # VETRIVEL
 
