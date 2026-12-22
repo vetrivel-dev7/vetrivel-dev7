@@ -1,6 +1,8 @@
 <div align="center">
-  <img src="github-banner.png" width="100%" alt="Vetrivel Developer Banner" />
+  <img src="Vetrivel’s%20Neon%20Developer%20Workspace.png" width="100%" alt="Vetrivel Developer Banner" />
 </div>
+
+<br/>
 
 <br/>
 <div align="center">
