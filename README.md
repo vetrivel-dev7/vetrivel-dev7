@@ -66,6 +66,12 @@ A multi-tenant e-commerce platform built for independent fashion and lifestyle s
 
 <div align="center">
 
+  ## CONTRIBUTION SNAKE
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/vetrivel-dev7/vetrivel-dev7/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake" />
+</div>
+
 ### "Turning ideas into digital experiences."
 
 **Thanks for visiting my profile!**
