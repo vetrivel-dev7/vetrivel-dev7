@@ -32,20 +32,47 @@
   <img src="https://skillicons.dev/icons?i=html,css,js,react,vite,nodejs,express,mysql,git,github,vscode" />
 </p>
 
-## FEATURED PROJECT
+## 🚀 FEATURED PROJECT
 
-### AUREL – Multi-Store E-commerce SaaS
+<div align="center">
 
-A multi-tenant e-commerce platform built for independent fashion and lifestyle stores.
+# AUREL
+### Multi-Store E-commerce SaaS
 
-- Multi-store architecture
-- Customer and store-owner dashboards
-- Product and inventory management
-- Shopping cart and wishlist
-- COD order management
-- Super-admin dashboard
+A modern multi-tenant e-commerce platform built for independent fashion and lifestyle businesses.
 
-**Tech:** React, Vite, Node.js, Express, MySQL
+</div>
+
+---
+
+### ✨ Key Features
+
+- 🏬 Multi-store architecture
+- 📦 Product & inventory management
+- 🛒 Shopping cart and wishlist
+- 👤 Customer and store-owner dashboards
+- 📋 COD order management
+- 👑 Super-admin dashboard
+
+### 🛠️ Tech Stack
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,vite,nodejs,express,mysql" />
+</p>
+
+<div align="center">
+
+<a href="https://aurel-ecommerce-saa-s.vercel.app/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-Visit_AUREL-8B9EFF?style=for-the-badge" />
+</a>
+
+<a href="https://github.com/vetrivel-dev7/Aurel-ecommerce-SaaS-">
+  <img src="https://img.shields.io/badge/SOURCE_CODE-GitHub-181717?style=for-the-badge&logo=github" />
+</a>
+
+</div>
+
+---
 
 [View AUREL on GitHub](https://github.com/vetrivel-dev7/Aurel-ecommerce-SaaS-)
 
