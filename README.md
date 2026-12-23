@@ -116,3 +116,7 @@ A modern multi-tenant e-commerce platform built for independent fashion and life
 **Thanks for visiting my profile!**
 
 </div>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vetrivel-dev7&label=Profile%20Views&color=8B9EFF&style=for-the-badge" alt="Profile views" />
+</p>
